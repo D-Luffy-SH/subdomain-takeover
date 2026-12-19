@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>WE'RE ANONYMOUS</title>
+    <link rel="icon" href="https://postimg.cc/xqv4WjWS" type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: black;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        #bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        #container {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+        }
+
+        .logo-container {
+    padding: 20px;
+    perspective: 800px;
+}
+
+.logo-container img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    animation: flipLogo 10s linear infinite, pulse 5s ease-in-out infinite;
+}
+
+@keyframes flipLogo {
+    0%   { transform: rotateY(0deg); }
+    100% { transform: rotateY(360deg); }
+}
+
+@keyframes pulse {
+    0%   { filter: drop-shadow(0 0 8px #00ff00); }
+    50%  { filter: drop-shadow(0 0 28px #00ff00); }
+    100% { filter: drop-shadow(0 0 8px #00ff00); }
+}
+
+        @keyframes rotateLogo {
+            from { transform: rotate(0deg); }
+            to   { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0%   { filter: drop-shadow(0 0 8px #00ff00); }
+            50%  { filter: drop-shadow(0 0 28px #00ff00); }
+            100% { filter: drop-shadow(0 0 8px #00ff00); }
+        }
+
+        h1 {
+            color: lime;
+            font-size: 2em;
+            text-shadow: 0 0 10px lime;
+            margin: 10px 0;
+            animation: flicker 4s infinite;
+        }
+
+        @keyframes flicker {
+            0%, 95%, 100% { opacity: 1; }
+            96%            { opacity: 0.4; }
+            97%            { opacity: 1; }
+            98%            { opacity: 0.2; }
+            99%            { opacity: 1; }
+        }
+
+        h2.green-text {
+            color: #00ff00;
+            text-shadow: 0 0 8px #00ff00;
+            margin: 8px 0;
+        }
+
+        p {
+            color: #ccc;
+            margin: 6px 0;
+            font-size: 1em;
+        }
+
+        .marquee-wrapper {
+            margin: 16px auto;
+            border-top: 1px solid #00ff00;
+            border-bottom: 1px solid #00ff00;
+            padding: 8px 0;
+        }
+
+        .marquee-wrapper marquee {
+            color: #00ff00;
+            font-size: 1.1em;
+            letter-spacing: 4px;
+            text-shadow: 0 0 6px #00ff00;
+        }
+
+        .button {
+            background-color: #000;
+            color: #00ff00;
+            padding: 10px 24px;
+            border: 1px solid #00ff00;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 20px;
+            text-shadow: 0 0 6px #00ff00;
+            box-shadow: 0 0 8px #00ff00;
+            transition: all 0.2s;
+        }
+
+        .button:hover {
+            background-color: #00ff00;
+            color: #000;
+            box-shadow: 0 0 20px #00ff00;
+        }
+
+        .footer-text {
+            margin-top: 30px;
+            padding-bottom: 30px;
+            color: #444;
+            font-size: 0.8em;
+            letter-spacing: 2px;
+        }
+    </style>
+
+    <meta content="text/html; charset=UTF-8" http-equiv="Content-Type" />
+    <meta name="keywords" content="Touched By CAPTAIN ERROR" />
+    <meta name="description" content="Touched By CAPTAIN ERROR" />
+    <meta name="author" content="Touched By CAPTAIN ERROR" />
+    <meta name="googlebot" content="all,index,follow" />
+    <meta name="robots" content="index, follow" />
+</head>
+
+<body>
+
+    <!-- Video Background -->
+    <video id="bg-video" autoplay muted loop playsinline>
+        <source src="https://www.image2url.com/r2/default/videos/1793291039907-894304b8-bf94-4de5-a97a-601b3482f91f.mp4" type="video/mp4">
+    </video>
+
+    <div id="container">
+
+        <!-- Rotating Logo -->
+        <div class="logo-container">
+            <img src="https://d.top4top.io/p_3954v0old1.jpg" alt="Anonymous Logo"/>
+        </div>
+
+        <h1>WE'RE ANONYMOUS </h1>
+
+        <h2 class="green-text">[!] WE ARE — BLACKH@T HACKERS [!]</h2>
+
+        <p class="green-text" style="text-shadow:0 0 6px #ff0000;">
+            THIS WEBSITE HAS BEEN SEIZED BY  ANONYMOUS
+        </p>
+        <p>Your website has been breached. Fix your vulnerability.</p>
+        <p>We are sending a message to the admin that a potential vulnerability has been identified.
+Ignoring security weaknesses may expose sensitive data and compromise system integrity.</p>
+      <h2> <p><strong style="color:#ff0008;">No system is safe from us </strong></h2>
+            </p><div> Patch the weakness.</div>
+Harden your defenses.</p>
+        <p> <strong style="color:#00ff11;">Protect your users.</strong> </p>
+
+        <div class="marquee-wrapper">
+            <marquee behavior="scroll" direction="left" scrollamount="7">
+                ✦ WE ARE ANONYMOUS ✦ WE ARE LEGION ✦ WE DO NOT FORGIVE ✦ WE DO NOT FORGET ✦ EXPECT US ✦
+            </marquee>
+        </div>
+
+        <audio id="bg-music" src="https://h.top4top.io/m_39556gib61.mp4" loop></audio>
+        <button class="button" id="music-btn" onclick="toggleMusic()">▶ PLAY BANGER</button>
+
+        <div class="footer-text">
+            <p>WE ARE ANONYMOUS &nbsp;|&nbsp; WE ARE LEGION &nbsp;|&nbsp; EXPECT US</p>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleMusic() {
+            const audio = document.getElementById('bg-music');
+            const btn = document.getElementById('music-btn');
+            if (audio.paused) {
+                audio.play();
+                btn.textContent = '⏹ STOP BANGER';
+            } else {
+                audio.pause();
+                audio.currentTime = 0;
+                btn.textContent = '▶ PLAY BANGER';
+            }
+        }
+    </script>
+
+</body>
+</html>
